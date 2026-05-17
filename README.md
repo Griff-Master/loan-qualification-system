@@ -69,6 +69,57 @@ A loan is rejected if:
 
 ---
 
+# Reflection Questions
+
+## 1. Why is Member passed as a parameter to assessLoan()?
+
+Because the method needs member information like salary, credit score, and employment status to assess the loan.
+
+---
+
+## 2. Why does assessLoan() return LoanAssessmentResult instead of printing directly?
+
+Because returning an object allows the result to be reused, stored, or displayed anywhere in the application.
+
+---
+
+## 3. What is the difference between returning a double and returning a class object?
+
+A double returns one value, while a class object can return multiple related values together.
+
+---
+
+## 4. Why is LoanCalculator separate from LoanService?
+
+To separate calculation logic from business decision logic and keep the code clean.
+
+---
+
+## 5. What happens if a method returns null?
+
+It may cause an error if the program tries to use an object that does not exist.
+
+---
+
+## 6. Why should fields be private?
+
+To protect data and support encapsulation.
+
+---
+
+## 7. What is the role of a constructor?
+
+A constructor initializes object values when an object is created.
+
+---
+
+## 8. What is the difference between object state and method behavior?
+
+Object state is the data stored in fields, while behavior is the actions performed by methods.
+
+---
+
+
 ### Screenshot Evidence
 ![Screenshot 1](images/Screenshot1.png)
 ![Screenshot 2](images/Screenshot2.png)
